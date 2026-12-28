@@ -1,0 +1,17 @@
+# Archives & Backups
+*.zip
+*.wbr
+*.sha256
+*.sql
+*.log
+
+# Secrets & Environment
+.env
+.env.*
+client_secret*.json
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
