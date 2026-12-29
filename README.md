@@ -86,4 +86,4 @@ Dirilis secara gratis di bawah **MIT License** — silakan lihat file [LICENSE](
 
 ---
 
-Dibuat dengan ❤️ oleh **[Opinikoe.id](https://www.opinikoe.id/)** — *Karya Anak Indonesia untuk Ekosistem WordPress.*
+Dibuat dengan ❤️ oleh [Opinikoe.id](https://www.opinikoe.id/) & [kolabeli.id](https://kolabeli.id/) — *Karya Anak Indonesia untuk Ekosistem WordPress.*
